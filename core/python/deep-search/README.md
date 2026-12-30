@@ -100,9 +100,9 @@ make install && make dev
 ```
 Your agent is now running at `http://localhost:5173`.
 
-### Using Vertex AI with the cloned repository
+### Using Vertex AI locally
 
-If you've already cloned the repository and want to use Vertex AI instead of AI Studio, create a `.env` file in the `app` folder with:
+For Vertex AI, add these settings to `app/.env`.
 
 ```bash
 echo "GOOGLE_GENAI_USE_VERTEXAI=TRUE" >> app/.env
@@ -270,3 +270,7 @@ If you encounter issues while setting up or running this agent, here are some re
 This agent recipe is provided for illustrative purposes only. It serves as a basic example of an agent and a foundational starting point for individuals or teams to develop their own agents.
 
 Users are solely responsible for any further development, testing, security hardening, and deployment of agents based on this recipe. We recommend thorough review, testing, and the implementation of appropriate safeguards before using any derived agent in a live or critical system.
+
+---
+
+[Aditya’s Agent Recipes](../../../README.md) · [Core patterns](../../README.md)

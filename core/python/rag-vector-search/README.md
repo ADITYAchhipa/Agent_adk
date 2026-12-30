@@ -61,3 +61,7 @@ See [`rag-agent-search`](../rag-agent-search) for an Agent Platform Search
 (Discovery Engine) variant with a GCS data connector, or
 [`multiformat-hybrid-rag`](../../../contrib/python/multiformat-hybrid-rag) for a production hybrid
 (semantic + keyword) system.
+
+---
+
+[Aditya’s Agent Recipes](../../../README.md) · [Core patterns](../../README.md)

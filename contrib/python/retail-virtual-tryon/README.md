@@ -121,3 +121,7 @@ Run the offline unit test suite:
 ```bash
 make test
 ```
+
+---
+
+[Aditya’s Agent Recipes](../../../README.md) · [Community recipes](../../README.md)

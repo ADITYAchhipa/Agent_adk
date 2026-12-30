@@ -242,7 +242,7 @@ describe("Shell Material menus (Agent picker, Appearance, Help)", () => {
     for (const req of httpMock.match(() => true)) {
       if (req.request.url === "/app-config.json") {
         req.flush({
-          feedbackUrl: "https://github.com/google/adk-recipes/issues/new",
+          feedbackUrl: "https://example.org/issues/new",
         });
       } else {
         req.flush({});

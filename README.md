@@ -1,8 +1,8 @@
 # Aditya’s Agent Recipes
 
-My collection of AI agent recipes built with the
-[Agent Development Kit](https://adk.dev). I use this project to explore how
-agents choose tools, remember context, and check their own work.
+I’ve organized 32 [Agent Development Kit](https://adk.dev) recipes around
+questions I want to explore. How does an agent choose a tool? What does it
+remember between conversations? How can it check its own work?
 
 [Core patterns](core/) · [Community recipes](contrib/) · [Retail plugin](plugins/retail/) · [Contributor guide](CONTRIBUTING.md)
 
@@ -49,8 +49,8 @@ with the [SEO checklist in Python](contrib/python/agent-skills-tutorial/app/agen
 ## Explore the collection
 
 - [Core](core/) covers patterns you can reuse in another agent.
-- [Community recipes](contrib/) cover complete workflows in Python, Go,
-  Java, Kotlin, and TypeScript. Try comparing the same workflow across languages.
+- [Community recipes](contrib/) cover complete workflows. Compare the financial advisor in Python, Go,
+  Java, Kotlin, and TypeScript to see how each SDK handles the same task.
 - [Plugins](plugins/) bundle skills for coding assistants. The retail plugin
   includes product search and virtual try-on.
 
@@ -64,7 +64,6 @@ recipe. The [checklist](docs/recipe-checklist.md) covers validation and testing.
 
 ## Credits and license
 
-I adapted this collection from [Google’s ADK Recipes](https://github.com/google/adk-recipes).
-This independent edition updates the project documentation, setup instructions,
-and contributor guidance. The original authors retain credit for their work.
-See the [Apache License 2.0](LICENSE).
+This is my independent edition of [Google’s ADK Recipes](https://github.com/google/adk-recipes).
+I reorganized the guides and adapted the setup instructions for this collection.
+The original recipes and contributions remain under the [Apache License 2.0](LICENSE).

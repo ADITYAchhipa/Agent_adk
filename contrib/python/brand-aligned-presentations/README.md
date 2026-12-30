@@ -96,10 +96,9 @@ Ensure your service account (or user account) has the following permissions:
 
 ### Installation
 
-1. **Clone the Repository**
+1. **Open the recipe from the project root**
     ```bash
-    git clone <your-repository-url>
-    cd <your-repository-directory>
+    cd contrib/python/brand-aligned-presentations
     ```
 
 2. **Configure Environment**
@@ -229,3 +228,7 @@ Show the outline of presentation for user approval
 **User Prompt:** “Outline approved. Please generate the presentation now. Make sure to use my default template, follow the research plan, and use the same layout as the presentation outline above.”
 
 **Agent Output:** Agent generates the powerpoint file and provides a Google Cloud Storage (GCS) URI and a direct download link for the completed PowerPoint presentation.
+
+---
+
+[Aditya’s Agent Recipes](../../../README.md) · [Community recipes](../../README.md)

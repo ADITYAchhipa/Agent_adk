@@ -208,3 +208,7 @@ a rescan, cached results are used unless you tick **Force reindex**.
 ## License
 
 Apache 2.0
+
+---
+
+[Aditya’s Agent Recipes](../../../../README.md) · [Plugins](../../../README.md)

@@ -367,3 +367,7 @@ uv run pytest tests/integration
 | `uv run adk run app` | Run the agent in interactive CLI mode |
 | `uv run uvicorn app.fast_api_app:app --reload` | Start the local FastAPI development server |
 | `uv run pytest` | Run the unit and runnability tests |
+
+---
+
+[Aditya’s Agent Recipes](../../../README.md) · [Community recipes](../../README.md)

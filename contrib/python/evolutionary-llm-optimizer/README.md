@@ -338,3 +338,7 @@ uv run pytest tests/integration
 | `uv run uvicorn app.fast_api_app:app --reload` | Start the local FastAPI development server (ADK dev UI, A2A) |
 | `uv run pytest` | Run the unit and runnability tests |
 | `uv run pytest tests/integration` | Run the live end-to-end and A2A tests |
+
+---
+
+[Aditya’s Agent Recipes](../../../README.md) · [Community recipes](../../README.md)

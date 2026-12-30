@@ -218,3 +218,7 @@ in your catalog, that's a bug worth filing.
 ## License
 
 Apache 2.0
+
+---
+
+[Aditya’s Agent Recipes](../../../../README.md) · [Plugins](../../../README.md)

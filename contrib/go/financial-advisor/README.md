@@ -114,3 +114,7 @@ The Cloud Run service account needs the Vertex AI User role
 ```bash
 gcloud run services proxy financial-advisor --region us-central1 --port 8080
 ```
+
+---
+
+[Aditya’s Agent Recipes](../../../README.md) · [Community recipes](../../README.md)

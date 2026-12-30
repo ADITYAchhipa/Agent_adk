@@ -74,7 +74,7 @@ Once installed, open your coding assistant in any workspace directory and prompt
 - **For Product Search:** *"Use the retail-product-search skill to set up a semantic product search agent for my catalog."*
 - **For Virtual Try-On:** *"Use the retail-virtual-tryon skill to build a virtual try-on studio with image and catwalk video support."*
 
-Or provision the sample GCP resources and run the runnability tests directly from `plugins/retail/`:
+Or provision the recipe’s Google Cloud resources and run the runnability tests directly from `plugins/retail/`:
 
 ```bash
 cd plugins/retail
@@ -133,3 +133,7 @@ plugins/retail/
   - [Agent Plugins v1.0.0 Specification][spec]
 
 [spec]: https://agent-plugins.org/specification
+
+---
+
+[Aditya’s Agent Recipes](../../README.md) · [Plugins](../README.md)

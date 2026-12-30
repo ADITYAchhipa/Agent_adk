@@ -70,3 +70,6 @@ agent-skills-tutorial/
 └── README.md
 ```
 
+---
+
+[Aditya’s Agent Recipes](../../../README.md) · [Community recipes](../../README.md)

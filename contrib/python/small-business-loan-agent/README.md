@@ -282,8 +282,7 @@ Run steps below:
 ### Installation
 
 ```bash
-# Clone the repository
-git clone <repo-url>
+# From the project root
 cd contrib/python/small-business-loan-agent
 
 # Install dependencies
@@ -502,7 +501,7 @@ Use the [Google Agents CLI](https://github.com/google/agents-cli) to create a pr
 uvx google-agents-cli setup
 ```
 
-**Create the project from this recipe** (run from the root of the `adk-recipes` repository, replace `my-loan-agent` with your project name):
+**Create the project from this recipe** (run from the project root, replace `my-loan-agent` with your project name):
 
 ```bash
 agents-cli create my-loan-agent -a local@contrib/python/small-business-loan-agent --auto-approve -o target
@@ -527,3 +526,7 @@ uvx google-agents-cli publish gemini-enterprise
 ## License
 
 Copyright 2026 Google LLC. Licensed under the Apache License, Version 2.0.
+
+---
+
+[Aditya’s Agent Recipes](../../../README.md) · [Community recipes](../../README.md)

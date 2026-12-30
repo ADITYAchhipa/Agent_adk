@@ -169,3 +169,7 @@ keeping the metadata server unreachable.
 ## Disclaimer
 
 This recipe is for educational and prototyping use. It is not production hardened and should be reviewed, tested, and secured before production deployment.
+
+---
+
+[Aditya’s Agent Recipes](../../../README.md) · [Community recipes](../../README.md)

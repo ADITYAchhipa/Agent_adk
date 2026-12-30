@@ -105,3 +105,7 @@ make publish-agent-garden PROJECT_ID=your-gcp-project-id
 ## License
 
 Apache 2.0
+
+---
+
+[Aditya’s Agent Recipes](../../../README.md) · [Community recipes](../../README.md)

@@ -178,3 +178,7 @@ The Google Agents CLI will prompt you to select deployment options and provides 
 ## Disclaimer
 
 This software is provided as-is, without warranty or representation for any use or purpose. This is recipe code intended for demonstration and learning purposes only. It is not intended for production use. Your use of this software is at your own risk.
+
+---
+
+[Aditya’s Agent Recipes](../../../README.md) · [Core patterns](../../README.md)

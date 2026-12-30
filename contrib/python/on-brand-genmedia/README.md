@@ -227,6 +227,8 @@ While the recipe reads from a local metadata store, the retrieval tool can be ex
 *   **Digital Asset Management (DAM) Systems**: Query enterprise asset repositories via APIs.
 
 #### 7. Similarity Logic & Score Tuning
-Customize the cosine similarity scoring calculations or change how attributes are weighted (e.g., prioritizing color palette alignment over subject type) to tune the relevance of retrieved assets for your specific use cases. 
+Customize the cosine similarity scoring calculations or change how attributes are weighted (e.g., prioritizing color palette alignment over subject type) to tune the relevance of retrieved assets for your specific use cases.
 
+---
 
+[Aditya’s Agent Recipes](../../../README.md) · [Community recipes](../../README.md)

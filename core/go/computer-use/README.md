@@ -23,7 +23,7 @@ This recipe is a real-time **computer-use agent** built with Gemini and [ADK Go 
 </div>
 
 > [!NOTE]
-> Sample code for learning and experiments. Not an officially supported Google product.
+> This independent recipe is for learning and experimentation.
 
 ## Quickstart
 
@@ -200,3 +200,7 @@ Also point your coding agent at [`AGENTS.md`](AGENTS.md), which lists where each
 - [Configuration](docs/configuration.md): models, regions and settings
 - [Extending](docs/extending.md): add a tool, a model or another operating system
 - [Tuning](docs/hillclimbing.md) and [evals](evals/README.md): measure a change before you keep it
+
+---
+
+[Aditya’s Agent Recipes](../../../README.md) · [Core patterns](../../README.md)

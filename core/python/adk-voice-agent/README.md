@@ -7,7 +7,7 @@
 
 </div>
 
-> **Not an officially supported Google product.** Recipe code for demonstration only.
+> This independent recipe is for learning and experimentation.
 
 ADK Voice Agent is an [ADK](https://google.github.io/adk-docs/) recipe for a Gemini Live
 voice agent that stays responsive while coding agents work in the background. Talk to it
@@ -113,4 +113,8 @@ See [Evals](docs/evals.md) for both eval suites.
 
 ## Disclaimer
 
-This repository is for demonstrative purposes only and is **not an officially supported Google product**, provided **without warranty or support of any kind**. Coding agents run commands on a computer you pay for and act in connected apps: read the [Security model](docs/security-model.md) before real use. [Apache 2.0](LICENSE).
+This recipe is provided **without warranty or support of any kind**. Coding agents run commands on a computer you pay for and act in connected apps: read the [Security model](docs/security-model.md) before real use. [Apache 2.0](LICENSE).
+
+---
+
+[Aditya’s Agent Recipes](../../../README.md) · [Core patterns](../../README.md)

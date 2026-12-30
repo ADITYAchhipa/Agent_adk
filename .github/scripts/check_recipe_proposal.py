@@ -23,6 +23,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import re
 import sys
 from pathlib import Path
@@ -38,9 +39,13 @@ CHECKER = "check_recipe_proposal.py"
 
 PROPOSAL_MARKER = "[RECIPE PROPOSAL]"
 MIN_TEMPLATE_SIGNALS = 3
+TEMPLATE_PATH = ".github/ISSUE_TEMPLATE/propose-a-new-recipe.md"
+REPOSITORY = os.environ.get("GITHUB_REPOSITORY")
+SERVER_URL = os.environ.get("GITHUB_SERVER_URL", "https://github.com")
 TEMPLATE_URL = (
-    "https://github.com/google/adk-recipes/blob/main/"
-    ".github/ISSUE_TEMPLATE/propose-a-new-recipe.md"
+    f"{SERVER_URL}/{REPOSITORY}/blob/HEAD/{TEMPLATE_PATH}"
+    if REPOSITORY
+    else TEMPLATE_PATH
 )
 
 GATE_A_REQUIRED_QUESTIONS: list[tuple[str, re.Pattern[str]]] = [

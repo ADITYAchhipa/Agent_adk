@@ -261,7 +261,7 @@ Use the [Google Agents CLI](https://github.com/google/agents-cli) to create a pr
 uvx google-agents-cli setup
 ```
 
-**Create the project from this recipe** (run from the root of the `adk-recipes` repository, replace `my-document-analyzer` with your project name):
+**Create the project from this recipe** (run from the project root, replace `my-document-analyzer` with your project name):
 
 ```bash
 agents-cli create my-document-analyzer -a local@contrib/python/high-volume-document-analyzer
@@ -301,3 +301,7 @@ uvx google-agents-cli publish gemini-enterprise
 ```
 
 > **Note:** This is an interactive command that defaults to your currently authenticated Google Cloud project and will prompt you to select the deployed Agent App you wish to link. If you prefer to register it under a different GCP project, update your active project via `gcloud config set project <project-id>` beforehand or refer to the [Google Agents CLI documentation](https://github.com/google/agents-cli) for more details.
+
+---
+
+[Aditya’s Agent Recipes](../../../README.md) · [Community recipes](../../README.md)

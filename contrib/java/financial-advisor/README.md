@@ -104,3 +104,7 @@ gcloud run deploy financial-advisor \
 
 The Cloud Run service account needs the Vertex AI User role
 (`roles/aiplatform.user`).
+
+---
+
+[Aditya’s Agent Recipes](../../../README.md) · [Community recipes](../../README.md)

@@ -1,4 +1,4 @@
-# Time Series Forecasting Agent with Google ADK and MCP Toolbox 🔮
+# Time Series Forecasting Agent with ADK and MCP Toolbox
 
 This recipe demonstrates a Time Series Forecasting Agent built using the Google Agent Development Kit (ADK) for Java. The agent leverages an MCP (Model Context Protocol) Toolbox server to access and execute forecasting tools defined against a Google BigQuery backend.
 
@@ -246,3 +246,7 @@ You can create a local proxy to your Cloud Run service for testing or if you wan
     ```
 
 This setup allows local development of the agent against a cloud-deployed toolbox instance. Remember to stop the proxy (Ctrl+C in the terminal running the proxy) when done.
+
+---
+
+[Aditya’s Agent Recipes](../../../README.md) · [Community recipes](../../README.md)

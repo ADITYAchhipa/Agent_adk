@@ -1,28 +1,18 @@
 # Aditya’s Agent Recipes · Plugins
 
-Installable industry and domain plugins following the
-[Google Agent Plugins v1.0.0 specification](https://agent-plugins.org/specification).
+The [retail plugin](retail/) gives a coding assistant two skills for building
+shopping applications. Choose a skill to build your own version or open its
+companion recipe to run the existing application.
 
-## Purpose
+| Task | Plugin skill | Companion recipe |
+| --- | --- | --- |
+| Find products by describing them in everyday language | [Product search](retail/skills/product-search/) | [Search agent](../contrib/python/retail-product-search/) |
+| Preview an outfit in an image or a short video | [Virtual try-on](retail/skills/virtual-tryon/) | [Try-on agent](../contrib/python/retail-virtual-tryon/) |
 
-Each folder under `plugins/<plugin-name>/` is a spec-compliant plugin bundle
-(`plugin.json` + `skills/<skill-name>/SKILL.md`) that teaches AI coding
-assistants (Gemini CLI, Claude Code, Antigravity, Codex, …) how to provision
-Google Cloud infrastructure, scaffold an ADK agent, evaluate it, and export a
-runnable application inside any developer workspace.
+Both skills use Google Cloud services. Review the prerequisites and costs in
+the skill guide before provisioning resources.
 
-If you are looking for standalone, container-ready ADK + FastAPI + A2A agents
-that deploy directly to **Vertex AI Agent Engine**, **Gemini Enterprise**,
-**Agent Garden**, or **Cloud Run**, see the companion recipes in
-[`contrib/`](../contrib/).
-
-## Available Plugins
-
-| Plugin | Included Skills | Companion Deployable Agents (`contrib/`) |
-|---|---|---|
-| [`retail/`](./retail/) | [`retail-product-search`](./retail/skills/product-search/) (Vector Search + BigQuery semantic catalog RAG)<br>[`retail-virtual-tryon`](./retail/skills/virtual-tryon/) (Gemini image + Veo catwalk video virtual try-on) | [`contrib/python/retail-product-search`](../contrib/python/retail-product-search/)<br>[`contrib/python/retail-virtual-tryon`](../contrib/python/retail-virtual-tryon/) |
-
-## Installing a Skill
+## Install a skill
 
 From the project root, run the command for the skill you want.
 
@@ -41,8 +31,10 @@ cd plugins/retail
 make surface
 ```
 
-## Contributing a Plugin
+## Contribute a plugin
 
 See [Plugin Layout and Specification](../docs/recipe-handbook/plugins.md) and
 the [recipe checklist](../docs/recipe-checklist.md) for structure, schema, and
 validation rules.
+
+[Project home](../README.md) · [Core patterns](../core/) · [Community recipes](../contrib/)

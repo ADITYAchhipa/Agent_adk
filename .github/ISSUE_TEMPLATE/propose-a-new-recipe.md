@@ -1,8 +1,9 @@
 ---
 name: Propose a New Recipe
-about: Use this to submit your recipe idea
+about: Propose a community recipe for Aditya’s Agent Recipes
 title: "[RECIPE PROPOSAL]"
 labels: contribute
+assignees: pierpaolo28, kgu-here
 type: Feature
 
 ---

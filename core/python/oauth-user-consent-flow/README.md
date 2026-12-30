@@ -384,3 +384,7 @@ The Google Agents CLI will prompt you to select deployment options and provides 
 - [Google ADK Documentation](https://google.github.io/adk-docs/) — Official ADK docs
 - [Google Agents CLI](https://github.com/google/agents-cli) — Production templates for GCP agents
 - [ADK Authentication](https://google.github.io/adk-docs/tools/authentication/) — OAuth flow details in ADK
+
+---
+
+[Aditya’s Agent Recipes](../../../README.md) · [Core patterns](../../README.md)

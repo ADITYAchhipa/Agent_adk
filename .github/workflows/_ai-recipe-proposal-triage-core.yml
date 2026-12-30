@@ -237,7 +237,7 @@ jobs:
           PROMPT: |-
             ## Role & Goal
 
-            You are an automated first-pass triage assistant for google/adk-recipes.
+            You are an automated first-pass triage assistant for ${{ github.repository }}.
             Gate A (template completeness) has already passed deterministically.
             Evaluate the recipe proposal against **Gates B–F** from the `triage-recipe-proposal` skill rubric appended below, and draft concise, neutral first-pass triage feedback.
             Do not call any tools.

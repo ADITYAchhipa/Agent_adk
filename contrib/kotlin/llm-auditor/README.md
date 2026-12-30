@@ -73,7 +73,7 @@ llm-auditor/
 
 ### Installation
 
-1.  Clone the repository and navigate to the agent directory:
+1.  Open the agent directory from the project root.
 
     ```bash
     cd contrib/kotlin/llm-auditor
@@ -184,3 +184,7 @@ Users are solely responsible for any further development, testing, security
 hardening, and deployment of agents based on this recipe. We recommend thorough
 review, testing, and the implementation of appropriate safeguards before using
 any derived agent in a live or critical system.
+
+---
+
+[Aditya’s Agent Recipes](../../../README.md) · [Community recipes](../../README.md)

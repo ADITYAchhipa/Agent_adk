@@ -338,3 +338,7 @@ rather than the exit status: `adk eval` exits `0` even when every case fails.
 | `uv run uvicorn app.fast_api_app:app --reload` | Start the local FastAPI development server |
 | `uv run python -m app.walkthrough` | Print a scripted conversation's staging outcomes (add `--a2ui` for the messages themselves) |
 | `uv run pytest` | Run all test suites |
+
+---
+
+[Aditya’s Agent Recipes](../../../README.md) · [Community recipes](../../README.md)

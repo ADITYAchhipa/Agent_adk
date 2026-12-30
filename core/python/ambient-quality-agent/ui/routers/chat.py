@@ -90,7 +90,7 @@ _LHA_ABSENT = {
     "state": "AQuA has no workspace state; the dashboard reads /api/config.",
     "workspace": "AQuA watches one deployed agent, so there is no workspace tree.",
     "uploads": "AQuA ingests telemetry from the observed agent, not uploads.",
-    "feedback": "Feedback is filed as an issue in google/adk-recipes.",
+    "feedback": "Open an issue in the project repository to share feedback.",
 }
 
 # The dashboard caps a name at 80 UTF-16 code units, so this limit only rejects

@@ -6,7 +6,7 @@
 
 This recipe shows how to build a long-horizon harness on ADK with capabilities like cross-session memory, a per-user sandbox, tool guardrails, sub-agents, and a self-improvement loop. Read it, then lift the patterns into your own agent.
 
-> **Not an officially supported Google product** — recipe code for demonstration only.
+> This independent recipe is for learning and experimentation.
 
 - **Study the components** — [`AGENTS.md`](AGENTS.md), where each row links to the function to start from
 - **Run it yourself** — [Quickstart](#quickstart)
@@ -154,4 +154,8 @@ make destroy   # flips the delete guards off, then terraform destroy of all the 
 
 ## Disclaimer
 
-This repository is for demonstrative purposes only and is **not an officially supported Google product**. It is reference/recipe code provided **without warranty or support of any kind**; review, test, and secure it before any real use. Licensed under Apache 2.0.
+This recipe is provided **without warranty or support of any kind**. Review, test, and secure it before any real use. Licensed under Apache 2.0.
+
+---
+
+[Aditya’s Agent Recipes](../../../README.md) · [Core patterns](../../README.md)

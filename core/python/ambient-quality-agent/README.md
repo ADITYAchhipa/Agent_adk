@@ -462,3 +462,11 @@ running release sends it as `usage_analytics.enabled` in its JSON output.
 ## Feedback
 
 Report bugs in this repository using the [bug report template](../../../.github/ISSUE_TEMPLATE/bug_report.md).
+
+To show **Send feedback** in the dashboard, set `feedbackUrl` in
+[`ui/web/app-config.json`](ui/web/app-config.json) to your issue tracker’s
+HTTPS URL before building the UI. Leave it empty to hide the link.
+
+---
+
+[Aditya’s Agent Recipes](../../../README.md) · [Core patterns](../../README.md)
