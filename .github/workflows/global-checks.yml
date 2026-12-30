@@ -1,0 +1,91 @@
+name: Global Checks
+
+# Generic and global pull request checks.
+# Enforces admin-only modification rules for repo-wide infrastructure paths
+# (`.github/`, `tools/`, `.agents/`, and root `pyproject.toml`, `uv.lock`,
+# `biome.json`, `.golangci.yml`, `AGENTS.md`).
+#
+# SECURITY
+# --------
+# Triggered by `pull_request_target` rather than `pull_request` for two reasons:
+#   1. GitHub runs the BASE branch's (`main`) copy of this workflow and of
+#      `tools/check_github_dir_changes.py`, so a non-admin PR cannot edit,
+#      weaken, or delete the check in the same PR.
+#   2. Fork PRs execute this check immediately instead of sitting in
+#      `action_required`, so unauthorized edits fail red right away and are
+#      held by Review Gate and `main` branch protection.
+#
+# This is safe because:
+#   - Permissions are strictly read-only (`contents: read`, `pull-requests: read`).
+#   - Only the base branch is checked out (no `ref:` override, no PR code on disk).
+#   - Changed file paths (including `previous_filename` for renames) are fetched
+#     solely via the GitHub REST API and passed as plain text to the base script.
+
+on: # zizmor: ignore[dangerous-triggers]
+  pull_request_target:
+    types: [opened, synchronize, reopened]
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check-github-dir-permissions:
+    name: Check .github/ directory permissions
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      pull-requests: read
+
+    steps:
+      # Base branch only: never add `ref:` here. The checker must always run
+      # from trusted `main`, never from the PR head.
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # ratchet:actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+
+      - name: Check permissions for admin-only paths
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          PR_AUTHOR: ${{ github.event.pull_request.user.login }}
+          AUTHOR_ASSOCIATION: ${{ github.event.pull_request.author_association }}
+          REPO: ${{ github.repository }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+
+          if [ "$EVENT_NAME" != "pull_request_target" ]; then
+            echo "[INFO] Not a pull request event (event: $EVENT_NAME); skipping admin-only path check."
+            exit 0
+          fi
+
+          if [ -z "$PR_NUMBER" ] || ! [[ "$PR_NUMBER" =~ ^[0-9]+$ ]]; then
+            echo "::error::Could not determine pull request number."
+            exit 1
+          fi
+
+          # Fetch every changed file (including previous_filename on renames)
+          # from the GitHub API rather than touching untrusted PR git refs.
+          # Written to a temp file first so a failed API call aborts under
+          # `set -e` instead of feeding empty stdin to the checker.
+          CHANGED_FILE="$(mktemp)"
+          trap 'rm -f "${CHANGED_FILE}"' EXIT
+
+          gh api --paginate \
+            "repos/${REPO}/pulls/${PR_NUMBER}/files" \
+            --jq '.[] | .filename, (.previous_filename // empty)' \
+            > "${CHANGED_FILE}"
+
+          python3 tools/check_github_dir_changes.py \
+            --changed-files "${CHANGED_FILE}" \
+            --author "$PR_AUTHOR" \
+            --author-association "$AUTHOR_ASSOCIATION" \
+            --repo "$REPO"
